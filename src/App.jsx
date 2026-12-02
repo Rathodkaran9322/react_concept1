@@ -11,25 +11,25 @@ function App() {
   const employees = [
     {
       id: 1,
-      name: "Pratik",
+      name: "Karan",
       designation: "Manager",
-      salary: 30000
+      salary: 50000
     },
     {
       id: 2,
-      name: "Kumbhar",
+      name: "Pratik",
       designation: "Accountant",
       salary: 40000
     },
     {
       id: 3,
-      name: "Bgmi",
+      name: "Khagesh",
       designation: "Developer",
-      salary: 40000
+      salary: 30000
     },
     {
       id: 4,
-      name: "Karan",
+      name: "Vaibhav",
       designation: "Java Fullstack",
       salary: 40000
     }
@@ -131,27 +131,27 @@ function App() {
       <hr />
 
       {/* Accordion Section */}
-      <h1 className="text-center my-4">React Accordion</h1>
+      <h1 className="text-center my-4">Frequently Asked Questions</h1>
 
       <div className="container">
         <div className="accordion" id="accordionExample">
 
           <Accordian
             id="One"
-            title="Accordion #1"
-            content="This is the first item's accordion body."
+            title="What payment method do you accept"
+            content="We accept UPI,credit and debit cards, net banking,and cash on delivery for eligible orders."
           />
 
           <Accordian
             id="Two"
-            title="Accordion #2"
-            content="This is the second item's accordion body."
+            title="How long does delivery take"
+            content="Standard delivery usually takes 2 to 5 business days depending on your location."
           />
 
           <Accordian
             id="Three"
-            title="Accordion #3"
-            content="This is the third item's accordion body."
+            title="Can I return or exchange an item?"
+            content="Yes,items can be returned or exchanged within 7 days of delivery as long as they are unused and in theirr original packaging."
           />
 
         </div>
@@ -160,24 +160,28 @@ function App() {
       <hr />
 
       {/* Progress Bar Section */}
-      <h2 className="text-center my-4">Skills Progress</h2>
-
+      <h2>My Skills</h2>
       <ProgressBar
         subject="HTML"
-        color="orange"
         percent={90}
+        color="red"
       />
 
       <ProgressBar
         subject="CSS"
-        color="blue"
         percent={80}
+        color="blue"
       />
 
       <ProgressBar
         subject="JavaScript"
-        color="green"
         percent={70}
+        color="green"
+      />
+      <ProgressBar
+        subject="React"
+        percent={50}
+        color="orange"
       />
 
       <hr />

@@ -5,9 +5,9 @@ function EmployeeTable({ employees }) {
     <div>
       <div className="border rounded-3 overflow-auto">
 
-        <table className="table table-striped mb-0">
+        <table className="table table-striped  table-hover table-info mb-0">
 
-          <thead>
+          <thead className="table-dark">
             <tr>
               <th>Emp</th>
               <th>Name</th>
