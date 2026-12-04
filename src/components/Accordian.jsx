@@ -35,4 +35,4 @@ const Accordian = ({ id, title, content }) => {
   );
 };
 
-export default Accordian
+export default Accordian;
