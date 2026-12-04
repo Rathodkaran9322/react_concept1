@@ -16,13 +16,13 @@ function App() {
     {
       id: 2,
       name: "Karan",
-      city: "Rathod",
+      city: "Ambad",
       course: "Web Developer",
     },
     {
       id: 3,
       name: "Mansor",
-      city: "kharad",
+      city: "Pune",
       course: "Web Developer",
     },
   ];
