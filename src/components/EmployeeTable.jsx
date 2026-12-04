@@ -5,9 +5,9 @@ function EmployeeTable({ employees }) {
     <div>
       <div className="border rounded-3 overflow-auto">
 
-        <table className="table table-striped  table-hover table-info mb-0">
+        <table className="table table-striped mb-0">
 
-          <thead className="table-dark">
+          <thead>
             <tr>
               <th>Emp</th>
               <th>Name</th>
@@ -34,4 +34,4 @@ function EmployeeTable({ employees }) {
   );
 }
 
-export default EmployeeTable;
+export default EmployeeTable
